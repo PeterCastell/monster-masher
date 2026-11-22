@@ -32,6 +32,7 @@ extends Triggerable
 			$AnimatableBody2D/NinePatchRect.size.x = v * 64
 			($AnimatableBody2D/CollisionShape2D.shape as RectangleShape2D).size.x = v * 64
 			$AnimatableBody2D/CollisionShape2D.position.x = v * 32
+			$Icon.position.x = width * 32
 		).call_deferred()
 
 @export_range(0, 4, 1) var icon: int = 0:
