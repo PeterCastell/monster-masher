@@ -52,8 +52,6 @@ func format_time(seconds: float) -> String:
 func _process(delta):
 	play_time += delta
 	if Input.is_action_pressed("restart"):
-		won = true
-		win_time = format_time(play_time)
 		get_tree().reload_current_scene()
 	
 	if Input.is_action_pressed("reset"):
@@ -71,7 +69,10 @@ func restart_level() -> void:
 
 func next_level() -> void:
 	if level_index+1 >= len(levels):
+		won = true
+		win_time = format_time(play_time)
 		get_tree().reload_current_scene()
+		return
 	enter_level(level_index + 1)
 	
 

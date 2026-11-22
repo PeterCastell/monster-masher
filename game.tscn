@@ -8,8 +8,10 @@
 [ext_resource type="PackedScene" uid="uid://bm5vvxaeo3lq5" path="res://Part/claws/claws.tscn" id="5_7jktm"]
 [ext_resource type="PackedScene" uid="uid://dygnjsr4iow7i" path="res://level/level_1_learn_movement.tscn" id="5_082n1"]
 [ext_resource type="PackedScene" uid="uid://bxfh3r80gk2dp" path="res://level/level_new_learn_bat.tscn" id="5_aa0lp"]
+[ext_resource type="PackedScene" uid="uid://dd4hob0sy0d3t" path="res://level/level_new_run2.tscn" id="5_edr7y"]
 [ext_resource type="PackedScene" uid="uid://b7sscnndalysk" path="res://level/level_basic_with.tscn" id="5_i2p71"]
 [ext_resource type="PackedScene" uid="uid://b2qetlidfq343" path="res://level/level_new_glide_to_win.tscn" id="5_iu0sx"]
+[ext_resource type="PackedScene" uid="uid://tevlutl4aucp" path="res://level/level_new_move_up.tscn" id="5_kq12w"]
 [ext_resource type="PackedScene" uid="uid://dk01ddfqjvkw5" path="res://level/level_All.tscn" id="5_xa8c5"]
 [ext_resource type="PackedScene" uid="uid://dk47dvowohpag" path="res://level/level_new_pushing.tscn" id="5_xex6t"]
 [ext_resource type="PackedScene" uid="uid://ovtpk60buvsa" path="res://level/level_4_witch.tscn" id="5_xfvwf"]
@@ -37,6 +39,7 @@
 [ext_resource type="AudioStream" uid="uid://uyxm6axdb2yp" path="res://Assets/Scary_Castle_Looped.wav" id="29_xfvwf"]
 [ext_resource type="AudioStream" uid="uid://bccpvqfuuippa" path="res://Assets/Scary_Castle_Menu_Loop.wav" id="31_xfvwf"]
 [ext_resource type="Script" uid="uid://dwyo1xbp3pxqx" path="res://levels_button.gd" id="32_4v2jo"]
+[ext_resource type="Texture2D" uid="uid://d2rs3hiwv61u2" path="res://button (2)click.png" id="32_eu6ph"]
 [ext_resource type="Script" uid="uid://dgdvbdhm77v3u" path="res://level_select.gd" id="33_iu0sx"]
 [ext_resource type="Texture2D" uid="uid://cpasc2cwn5u1q" path="res://Assets/button (1).png" id="34_r62pu"]
 [ext_resource type="Texture2D" uid="uid://b0rucvj4apuxb" path="res://Assets/button (1)click.png" id="35_klri6"]
@@ -2459,7 +2462,8 @@ part_scenes = Dictionary[int, PackedScene]({
 2: ExtResource("4_xex6t")
 })
 bottom_ui_hint = NodePath("UI/Canvas/ResetText/Label")
-levels = Array[PackedScene]([ExtResource("5_082n1"), ExtResource("15_dhpj7"), ExtResource("6_f1jbl"), ExtResource("5_xfvwf"), ExtResource("8_7knny"), ExtResource("5_aa0lp"), ExtResource("7_36jdj"), ExtResource("5_iu0sx"), ExtResource("7_vaj68"), ExtResource("5_xex6t"), ExtResource("5_i2p71"), ExtResource("5_xa8c5"), ExtResource("12_5b14r"), ExtResource("8_f1jbl"), ExtResource("9_vaj68"), ExtResource("17_082n1")])
+levels = Array[PackedScene]([ExtResource("5_082n1"), ExtResource("15_dhpj7"), ExtResource("6_f1jbl"), ExtResource("5_xfvwf"), ExtResource("8_7knny"), ExtResource("5_aa0lp"), ExtResource("7_36jdj"), ExtResource("5_iu0sx"), ExtResource("7_vaj68"), ExtResource("5_xex6t"), ExtResource("5_i2p71"), ExtResource("12_5b14r"), ExtResource("5_xa8c5"), ExtResource("8_f1jbl"), ExtResource("5_edr7y"), ExtResource("5_kq12w"), ExtResource("9_vaj68"), ExtResource("17_082n1")])
+metadata/_edit_vertical_guides_ = [-109.0]
 
 [node name="World" type="Node2D" parent="." unique_id=1718165157]
 script = ExtResource("2_vef74")
@@ -2799,6 +2803,7 @@ offset_bottom = 206.15997
 grow_horizontal = 2
 grow_vertical = 2
 texture_normal = ExtResource("19_f1jbl")
+texture_pressed = ExtResource("32_eu6ph")
 stretch_mode = 0
 script = ExtResource("32_4v2jo")
 
@@ -2942,11 +2947,12 @@ libraries/ = SubResource("AnimationLibrary_36jdj")
 
 [node name="TimeLabel" type="Label" parent="UI/Canvas" unique_id=1940609172]
 visible = false
-anchors_preset = -1
-anchor_right = 3.2500002
-anchor_bottom = 1.1500001
-offset_right = -90.0
-offset_bottom = -23.0
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -46.0
+offset_right = 130.0
+grow_vertical = 0
 theme_override_fonts/font = ExtResource("17_36jdj")
 theme_override_font_sizes/font_size = 50
 text = "Time:"

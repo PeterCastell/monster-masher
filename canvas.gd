@@ -10,6 +10,7 @@ var icon_holder: HBoxContainer:
 var played = false
 @onready var start_lightning: ColorRect = $MainMenu/StartLightning
 @onready var time_label: Label = $TimeLabel
+@onready var play: TextureButton = $MainMenu/Play
 
 func _ready():
 	# pause
@@ -18,7 +19,10 @@ func _ready():
 	if Game.instance.won:
 		# visibilize
 		time_label.visible = true
-		time_label.text = Game.instance.win_time
+		time_label.text = "Time: " +  Game.instance.win_time
+	else:
+		time_label.visible = false
+		
 	
 func _process(delta: float) -> void:
 	if Input.is_key_pressed(KEY_ESCAPE) and can_view_operation_screen:
@@ -32,6 +36,8 @@ func _process(delta: float) -> void:
 			operation_toggled = false
 
 func _on_play_button_pressed() -> void:
+	play.disabled = true
+	play.self_modulate = Color(0.589, 0.589, 0.589, 1.0)
 	Game.instance.is_speedrunning = true
 	Game.instance.play_time = 0
 	start_lightning.visible = true
@@ -44,6 +50,7 @@ func _on_play_button_pressed() -> void:
 	start_lightning.visible = false
 	$FadeAnimator.play_backwards("fade")
 	played = true
+	play.disabled = false
 	Game.instance.enter_level(0)
 
 #func _on_timer_timeout() -> void:

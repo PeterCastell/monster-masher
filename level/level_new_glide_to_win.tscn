@@ -60,7 +60,7 @@ position = Vector2(131, -192)
 rotation = -1.5707964
 
 [node name="Spike3" parent="." unique_id=1123560885 instance=ExtResource("9_211kk")]
-position = Vector2(-1153, -126)
+position = Vector2(-1149, -126)
 
 [node name="Area2D" parent="Spike3" index="0" unique_id=1795945302]
 position = Vector2(91, -28)
@@ -75,9 +75,10 @@ scale = Vector2(0.28001952, 1)
 
 [node name="TextureRect" parent="Spike3" index="2" unique_id=1163332271]
 offset_right = 64.0
+metadata/_edit_use_anchors_ = true
 
 [node name="Spike11" parent="." unique_id=2146450721 instance=ExtResource("9_211kk")]
-position = Vector2(-703, -194)
+position = Vector2(-699, -194)
 rotation = 3.1415927
 
 [node name="Area2D" parent="Spike11" index="0" unique_id=1795945302]
@@ -93,9 +94,10 @@ scale = Vector2(0.28001952, 1)
 
 [node name="TextureRect" parent="Spike11" index="2" unique_id=1163332271]
 offset_right = 64.0
+metadata/_edit_use_anchors_ = true
 
 [node name="Spike14" parent="." unique_id=623906784 instance=ExtResource("9_211kk")]
-position = Vector2(-1090, -322)
+position = Vector2(-1086, -322)
 rotation = 3.1415927
 
 [node name="Area2D" parent="Spike14" index="0" unique_id=1795945302]
@@ -111,9 +113,10 @@ scale = Vector2(0.28001952, 1)
 
 [node name="TextureRect" parent="Spike14" index="2" unique_id=1163332271]
 offset_right = 64.0
+metadata/_edit_use_anchors_ = true
 
 [node name="Spike15" parent="." unique_id=450644887 instance=ExtResource("9_211kk")]
-position = Vector2(-1026, -386)
+position = Vector2(-1022, -386)
 rotation = 3.1415927
 
 [node name="Area2D" parent="Spike15" index="0" unique_id=1795945302]
@@ -129,9 +132,10 @@ scale = Vector2(0.28001952, 1)
 
 [node name="TextureRect" parent="Spike15" index="2" unique_id=1163332271]
 offset_right = 64.0
+metadata/_edit_use_anchors_ = true
 
 [node name="Spike16" parent="." unique_id=1940885992 instance=ExtResource("9_211kk")]
-position = Vector2(-962, -450)
+position = Vector2(-958, -450)
 rotation = 3.1415927
 
 [node name="Area2D" parent="Spike16" index="0" unique_id=1795945302]
@@ -147,9 +151,10 @@ scale = Vector2(0.28001952, 1)
 
 [node name="TextureRect" parent="Spike16" index="2" unique_id=1163332271]
 offset_right = 64.0
+metadata/_edit_use_anchors_ = true
 
 [node name="Spike17" parent="." unique_id=720918341 instance=ExtResource("9_211kk")]
-position = Vector2(-898, -514)
+position = Vector2(-894, -514)
 rotation = 3.1415927
 
 [node name="Area2D" parent="Spike17" index="0" unique_id=1795945302]
@@ -165,9 +170,10 @@ scale = Vector2(0.28001952, 1)
 
 [node name="TextureRect" parent="Spike17" index="2" unique_id=1163332271]
 offset_right = 64.0
+metadata/_edit_use_anchors_ = true
 
 [node name="Spike18" parent="." unique_id=50634133 instance=ExtResource("9_211kk")]
-position = Vector2(-834, -578)
+position = Vector2(-830, -578)
 rotation = 3.1415927
 
 [node name="Area2D" parent="Spike18" index="0" unique_id=1795945302]
@@ -183,9 +189,10 @@ scale = Vector2(0.28001952, 1)
 
 [node name="TextureRect" parent="Spike18" index="2" unique_id=1163332271]
 offset_right = 64.0
+metadata/_edit_use_anchors_ = true
 
 [node name="Spike12" parent="." unique_id=1049784307 instance=ExtResource("9_211kk")]
-position = Vector2(-639, -130)
+position = Vector2(-635, -130)
 rotation = 3.1415927
 
 [node name="Area2D" parent="Spike12" index="0" unique_id=1795945302]
@@ -201,9 +208,10 @@ scale = Vector2(0.28001952, 1)
 
 [node name="TextureRect" parent="Spike12" index="2" unique_id=1163332271]
 offset_right = 64.0
+metadata/_edit_use_anchors_ = true
 
 [node name="Spike13" parent="." unique_id=721344512 instance=ExtResource("9_211kk")]
-position = Vector2(-575, -66)
+position = Vector2(-571, -66)
 rotation = 3.1415927
 
 [node name="Area2D" parent="Spike13" index="0" unique_id=1795945302]
@@ -219,9 +227,10 @@ scale = Vector2(0.28001952, 1)
 
 [node name="TextureRect" parent="Spike13" index="2" unique_id=1163332271]
 offset_right = 64.0
+metadata/_edit_use_anchors_ = true
 
 [node name="Spike4" parent="." unique_id=1712661711 instance=ExtResource("9_211kk")]
-position = Vector2(-1089, -62)
+position = Vector2(-1085, -62)
 
 [node name="Area2D" parent="Spike4" index="0" unique_id=1795945302]
 position = Vector2(91, -28)
@@ -236,9 +245,10 @@ scale = Vector2(0.28001952, 1)
 
 [node name="TextureRect" parent="Spike4" index="2" unique_id=1163332271]
 offset_right = 64.0
+metadata/_edit_use_anchors_ = true
 
 [node name="Spike5" parent="." unique_id=1096241212 instance=ExtResource("9_211kk")]
-position = Vector2(-1025, 2)
+position = Vector2(-1021, 2)
 
 [node name="Area2D" parent="Spike5" index="0" unique_id=1795945302]
 position = Vector2(91, -28)
@@ -253,9 +263,10 @@ scale = Vector2(0.28001952, 1)
 
 [node name="TextureRect" parent="Spike5" index="2" unique_id=1163332271]
 offset_right = 64.0
+metadata/_edit_use_anchors_ = true
 
 [node name="Spike6" parent="." unique_id=1315779376 instance=ExtResource("9_211kk")]
-position = Vector2(-961, 66)
+position = Vector2(-957, 66)
 
 [node name="Area2D" parent="Spike6" index="0" unique_id=1795945302]
 position = Vector2(91, -28)
@@ -270,9 +281,10 @@ scale = Vector2(0.28001952, 1)
 
 [node name="TextureRect" parent="Spike6" index="2" unique_id=1163332271]
 offset_right = 64.0
+metadata/_edit_use_anchors_ = true
 
 [node name="Spike7" parent="." unique_id=1357133646 instance=ExtResource("9_211kk")]
-position = Vector2(-897, 130)
+position = Vector2(-893, 130)
 
 [node name="Area2D" parent="Spike7" index="0" unique_id=1795945302]
 position = Vector2(91, -28)
@@ -289,7 +301,7 @@ scale = Vector2(0.28001952, 1)
 offset_right = 64.0
 
 [node name="Spike8" parent="." unique_id=1307019535 instance=ExtResource("9_211kk")]
-position = Vector2(-833, 194)
+position = Vector2(-829, 194)
 
 [node name="Area2D" parent="Spike8" index="0" unique_id=1795945302]
 position = Vector2(91, -28)
@@ -304,9 +316,10 @@ scale = Vector2(0.28001952, 1)
 
 [node name="TextureRect" parent="Spike8" index="2" unique_id=1163332271]
 offset_right = 64.0
+metadata/_edit_use_anchors_ = true
 
 [node name="Spike9" parent="." unique_id=271020621 instance=ExtResource("9_211kk")]
-position = Vector2(-769, 258)
+position = Vector2(-765, 258)
 
 [node name="Area2D" parent="Spike9" index="0" unique_id=1795945302]
 position = Vector2(91, -28)

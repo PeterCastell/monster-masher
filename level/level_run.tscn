@@ -8,14 +8,20 @@
 [ext_resource type="PackedScene" uid="uid://d1pog1i3vl12w" path="res://PlayerExitPoint/player_exit.tscn" id="7_hymaa"]
 [ext_resource type="PackedScene" uid="uid://bkfkekb2y2kpe" path="res://grates/grate.tscn" id="7_s66bg"]
 [ext_resource type="PackedScene" uid="uid://b7wqnunvq53q" path="res://Triggerables/rising_wall.tscn" id="8_0drr6"]
+[ext_resource type="Texture2D" uid="uid://c4ijir6udcgim" path="res://Triggerables/rising_wall_base.png" id="9_i8y31"]
 [ext_resource type="Texture2D" uid="uid://c1om2kfmhgns3" path="res://Activators/monsterButton.png" id="9_s66bg"]
 [ext_resource type="PackedScene" uid="uid://cbqsfaq3kdg8d" path="res://Spike/spike.tscn" id="9_u45gu"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_uj5ui"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5g4mt"]
 resource_local_to_scene = true
 size = Vector2(256, 10368)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_i8y31"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_qnat1"]
+resource_local_to_scene = true
+atlas = ExtResource("9_i8y31")
+region = Rect2(0, 31, 329, 27)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gr7et"]
 resource_local_to_scene = true
 atlas = ExtResource("9_s66bg")
 region = Rect2(155, 44, 10, 10)
@@ -37,7 +43,7 @@ position = Vector2(2056, -102)
 part_type = 2
 
 [node name="PlayerSpawnPoint" parent="." unique_id=1087440668 instance=ExtResource("4_5dm0g")]
-position = Vector2(116, -57)
+position = Vector2(112, -67)
 
 [node name="PlayerExit" parent="." unique_id=1897218805 instance=ExtResource("7_hymaa")]
 position = Vector2(10578, -148)
@@ -101,13 +107,14 @@ offset_bottom = 10368.0
 
 [node name="CollisionShape2D" parent="RisingWall/AnimatableBody2D" index="3" unique_id=525258301]
 position = Vector2(128, 5184)
-shape = SubResource("RectangleShape2D_uj5ui")
+shape = SubResource("RectangleShape2D_5g4mt")
 
 [node name="Base" parent="RisingWall" index="1" unique_id=1005081420]
 position = Vector2(128, 5)
+texture = SubResource("AtlasTexture_qnat1")
 
 [node name="Icon" parent="RisingWall" index="2" unique_id=1022362824]
-texture = SubResource("AtlasTexture_i8y31")
+texture = SubResource("AtlasTexture_gr7et")
 index = 1
 
 [node name="Grate" parent="." unique_id=162422700 instance=ExtResource("7_s66bg")]
