@@ -2,7 +2,7 @@ extends CharacterBody2D
 class_name Player
 
 var held_part : Part = null
-
+var dead : bool = false 
 const gravity = 1300
 const jump_speed = 650
 const max_speed = 500
@@ -180,4 +180,10 @@ func _physics_process(delta: float) -> void:
 
 
 func kill() -> void:
+	if dead:
+		return
+	dead = true
 	Game.instance.restart_level()
+	(func():
+		dead = false
+	).call_deferred()

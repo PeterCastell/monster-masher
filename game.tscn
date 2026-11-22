@@ -34,7 +34,9 @@
 [ext_resource type="Texture2D" uid="uid://bmfoqohq0ye25" path="res://level/tiles/mc.webp" id="17_boyg6"]
 [ext_resource type="FontFile" uid="uid://cunne1d5bjbud" path="res://Assets/CreeperPixelRegular-DMYx.ttf" id="18_hb5m1"]
 [ext_resource type="Texture2D" uid="uid://4s0nk2droxn4" path="res://Assets/button.png" id="19_f1jbl"]
+[ext_resource type="PackedScene" uid="uid://divxytrifvn3n" path="res://level/level_new_simple_dropping.tscn" id="23_t46w6"]
 [ext_resource type="Script" uid="uid://dyb7wtjdnft7e" path="res://music.gd" id="23_vaj68"]
+[ext_resource type="PackedScene" uid="uid://ud6fm0yhe74u" path="res://level/level_new_the_most_epic_climb.tscn" id="24_m28ev"]
 [ext_resource type="AudioStream" uid="uid://oo75n2bhj3p5" path="res://Assets/Audio/thunderClap.mp3" id="26_5b14r"]
 [ext_resource type="AudioStream" uid="uid://uyxm6axdb2yp" path="res://Assets/Scary_Castle_Looped.wav" id="29_xfvwf"]
 [ext_resource type="AudioStream" uid="uid://bccpvqfuuippa" path="res://Assets/Scary_Castle_Menu_Loop.wav" id="31_xfvwf"]
@@ -2462,7 +2464,7 @@ part_scenes = Dictionary[int, PackedScene]({
 2: ExtResource("4_xex6t")
 })
 bottom_ui_hint = NodePath("UI/Canvas/ResetText/Label")
-levels = Array[PackedScene]([ExtResource("5_082n1"), ExtResource("15_dhpj7"), ExtResource("6_f1jbl"), ExtResource("5_xfvwf"), ExtResource("8_7knny"), ExtResource("5_aa0lp"), ExtResource("7_36jdj"), ExtResource("5_iu0sx"), ExtResource("7_vaj68"), ExtResource("5_xex6t"), ExtResource("5_i2p71"), ExtResource("12_5b14r"), ExtResource("5_xa8c5"), ExtResource("8_f1jbl"), ExtResource("5_edr7y"), ExtResource("5_kq12w"), ExtResource("9_vaj68"), ExtResource("17_082n1")])
+levels = Array[PackedScene]([ExtResource("5_082n1"), ExtResource("15_dhpj7"), ExtResource("6_f1jbl"), ExtResource("5_xfvwf"), ExtResource("8_7knny"), ExtResource("5_aa0lp"), ExtResource("7_36jdj"), ExtResource("5_iu0sx"), ExtResource("7_vaj68"), ExtResource("5_xex6t"), ExtResource("23_t46w6"), ExtResource("5_i2p71"), ExtResource("12_5b14r"), ExtResource("5_xa8c5"), ExtResource("8_f1jbl"), ExtResource("5_edr7y"), ExtResource("5_kq12w"), ExtResource("9_vaj68"), ExtResource("17_082n1"), ExtResource("24_m28ev")])
 metadata/_edit_vertical_guides_ = [-109.0]
 
 [node name="World" type="Node2D" parent="." unique_id=1718165157]

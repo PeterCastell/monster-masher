@@ -12,16 +12,16 @@
 [ext_resource type="Texture2D" uid="uid://c1om2kfmhgns3" path="res://Activators/monsterButton.png" id="9_s66bg"]
 [ext_resource type="PackedScene" uid="uid://cbqsfaq3kdg8d" path="res://Spike/spike.tscn" id="9_u45gu"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_5g4mt"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i8y31"]
 resource_local_to_scene = true
 size = Vector2(256, 10368)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_qnat1"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_5g4mt"]
 resource_local_to_scene = true
 atlas = ExtResource("9_i8y31")
 region = Rect2(0, 31, 329, 27)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_gr7et"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_qnat1"]
 resource_local_to_scene = true
 atlas = ExtResource("9_s66bg")
 region = Rect2(155, 44, 10, 10)
@@ -107,14 +107,14 @@ offset_bottom = 10368.0
 
 [node name="CollisionShape2D" parent="RisingWall/AnimatableBody2D" index="3" unique_id=525258301]
 position = Vector2(128, 5184)
-shape = SubResource("RectangleShape2D_5g4mt")
+shape = SubResource("RectangleShape2D_i8y31")
 
 [node name="Base" parent="RisingWall" index="1" unique_id=1005081420]
 position = Vector2(128, 5)
-texture = SubResource("AtlasTexture_qnat1")
+texture = SubResource("AtlasTexture_5g4mt")
 
 [node name="Icon" parent="RisingWall" index="2" unique_id=1022362824]
-texture = SubResource("AtlasTexture_gr7et")
+texture = SubResource("AtlasTexture_qnat1")
 index = 1
 
 [node name="Grate" parent="." unique_id=162422700 instance=ExtResource("7_s66bg")]

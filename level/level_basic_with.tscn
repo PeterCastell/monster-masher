@@ -27,7 +27,7 @@ position = Vector2(1426, -99)
 part_type = 2
 
 [node name="PlayerSpawnPoint" parent="." unique_id=1087440668 instance=ExtResource("4_72mi1")]
-position = Vector2(1240, -73)
+position = Vector2(1240, -66)
 
 [node name="Lever" parent="." unique_id=1250449008 instance=ExtResource("5_r466s")]
 position = Vector2(667, -331)
@@ -59,7 +59,7 @@ position = Vector2(1944, -65)
 position = Vector2(1755, -65)
 
 [node name="Spike5" parent="." unique_id=98098974 instance=ExtResource("3_umnip")]
-position = Vector2(2135, -64)
+position = Vector2(2008, -64)
 
 [node name="RisingWall" parent="." unique_id=705945485 instance=ExtResource("9_7ufxb")]
 position = Vector2(256, -64)
