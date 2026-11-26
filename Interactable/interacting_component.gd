@@ -32,6 +32,8 @@ func _process(delta: float) -> void:
 					postfix = " pick up"
 			if current_interactions[0].interact_group == "LEVER":
 					postfix = " pull"
+			if current_interactions[0].interact_group == "DOOR":
+					postfix = " exit"
 			label.text = "E" + postfix
 			label.show() 
 			if (change_text):

@@ -2464,7 +2464,7 @@ part_scenes = Dictionary[int, PackedScene]({
 2: ExtResource("4_xex6t")
 })
 bottom_ui_hint = NodePath("UI/Canvas/ResetText/Label")
-levels = Array[PackedScene]([ExtResource("5_082n1"), ExtResource("15_dhpj7"), ExtResource("6_f1jbl"), ExtResource("5_xfvwf"), ExtResource("8_7knny"), ExtResource("5_aa0lp"), ExtResource("7_36jdj"), ExtResource("5_iu0sx"), ExtResource("7_vaj68"), ExtResource("5_xex6t"), ExtResource("23_t46w6"), ExtResource("5_i2p71"), ExtResource("12_5b14r"), ExtResource("5_xa8c5"), ExtResource("8_f1jbl"), ExtResource("5_edr7y"), ExtResource("5_kq12w"), ExtResource("9_vaj68"), ExtResource("17_082n1"), ExtResource("24_m28ev")])
+levels = Array[PackedScene]([ExtResource("5_082n1"), ExtResource("15_dhpj7"), ExtResource("6_f1jbl"), ExtResource("5_xfvwf"), ExtResource("8_7knny"), ExtResource("5_aa0lp"), ExtResource("7_36jdj"), ExtResource("5_iu0sx"), ExtResource("7_vaj68"), ExtResource("5_xex6t"), ExtResource("23_t46w6"), ExtResource("5_i2p71"), ExtResource("12_5b14r"), ExtResource("5_xa8c5"), ExtResource("24_m28ev"), ExtResource("8_f1jbl"), ExtResource("5_edr7y"), ExtResource("5_kq12w"), ExtResource("9_vaj68"), ExtResource("17_082n1")])
 metadata/_edit_vertical_guides_ = [-109.0]
 
 [node name="World" type="Node2D" parent="." unique_id=1718165157]
@@ -2890,7 +2890,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/h_separation = 20
 theme_override_constants/v_separation = 10
-columns = 9
+columns = 10
 script = ExtResource("33_iu0sx")
 
 [node name="TextureButton" type="TextureButton" parent="UI/Canvas/MainMenu/ColorRect" unique_id=604371239]

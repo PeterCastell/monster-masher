@@ -22,7 +22,7 @@ region = Rect2(10, 97, 45, 15)
 atlas = ExtResource("4_5ckb4")
 region = Rect2(8, 175, 48, 14)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_8xt3g"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_delce"]
 resource_local_to_scene = true
 atlas = ExtResource("5_ic4kh")
 region = Rect2(155, 11, 10, 10)
@@ -68,5 +68,5 @@ texture = SubResource("AtlasTexture_qp288")
 
 [node name="Icon" parent="." unique_id=1022362824 instance=ExtResource("5_delce")]
 position = Vector2(0, 17)
-texture = SubResource("AtlasTexture_8xt3g")
+texture = SubResource("AtlasTexture_delce")
 index = 0
