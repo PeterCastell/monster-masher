@@ -79,6 +79,7 @@ func next_level() -> void:
 func enter_level(index: int) -> void:
 	bottom_ui_hint.text = ""
 	player.reset()
+	%LevelCount.text = "Level " + str(index+1)
 	for item in world.parts.get_children():
 		item.queue_free()
 	if level != null:
