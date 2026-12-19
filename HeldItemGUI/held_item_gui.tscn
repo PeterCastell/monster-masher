@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://qsufbs4b5hkh" path="res://Assets/images.png" id="1_lkdvp"]
 [ext_resource type="Script" uid="uid://dinjar0gkpyn6" path="res://HeldItemGUI/held_item_gui.gd" id="2_de5li"]
+[ext_resource type="FontFile" uid="uid://6cy5ijy3g3ys" path="res://upheavtt.ttf" id="3_iyvvg"]
 
 [node name="HeldItemGUI" type="TextureRect" unique_id=1644713169]
 offset_right = 64.0
@@ -24,3 +25,17 @@ offset_bottom = 25.0
 grow_horizontal = 2
 grow_vertical = 2
 expand_mode = 3
+
+[node name="Label" type="Label" parent="." unique_id=1908235219]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 63.0
+offset_right = 66.0
+offset_bottom = 117.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_iyvvg")
+theme_override_font_sizes/font_size = 14
+text = "S To Drop
+"
